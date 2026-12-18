@@ -38,7 +38,7 @@ jobs:
       - name: Build pinned dependencies
         run: |
           ./scripts/build_native_deps.sh
-          ./scripts/fetch_dotnet_runtime.sh /tmp/runtime
+          ./scripts/fetch_dotnet_runtime.sh out/runtime
           ./scripts/apply_patches.sh
           ./scripts/build_packages_parallel.sh
           ./scripts/restore_and_build.sh
